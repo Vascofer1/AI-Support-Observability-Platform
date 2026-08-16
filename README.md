@@ -53,7 +53,7 @@ Clone the repository and enter it:
 
 ```bash
 git clone <your-repository-url>
-cd distributed-ai-observability-platform
+cd AI-Support-Observability-Platform
 ```
 
 Start the application:
